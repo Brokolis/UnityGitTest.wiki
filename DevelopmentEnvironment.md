@@ -46,7 +46,7 @@ The *Unity* project has a *GitHub* plugin installed. It supports creating commit
 
 # Project setup
 
-Clone this repository using your *Git* client. With *GitHub Desktop* you can do this by selecting one from the list of *Your repositories* or pressing the *Clone a repository from the internet...* and following the instructions.
+Clone this repository using your *Git* client. With *GitHub Desktop* you can do this by selecting one from the list of *Your repositories* or pressing the *Clone a repository from the internet...* button and following the instructions.
 
 After cloning is done, open the *Unity* project, located at `Tree/` directory. This will create the necessary files for the *Unity* and C# project. Some errors might show up in console when first opening the project. Just clear the console, if all errors go away then you can ignore them. You can open the *GitHub* plugin's window by clicking *Window -> GitHub*.
 
@@ -58,7 +58,7 @@ You can now open the solution (`Tree/Tree.sln`) in your IDE.
 
 **This is very important:**
 
-After the project has been opened in *Unity* and the *GitHub* plugin has been completely setup, the *Unity* merge tool **must** be configured to be able to merge `*.unity` (scenes files) and `*.prefab` files correctly. Any default merging tools will not be able to merge these files correctly and corrupt them.
+After the project has been opened in *Unity* and the *GitHub* plugin has been completely setup, the *Unity* merge tool **must** be configured to be able to merge `*.unity` (scenes files) and `*.prefab` files correctly. Any default merging tools will not be able to merge these files correctly and will corrupt them.
 
 In order to do that, you have to edit the `.git/config` file (it's located in the repository's root directory, where you cloned the project into). The `.git/` directory is usually hidden, so enable showing of hidden files if you don't see it. Then append these lines to the end of the file, changing the `_UNITY_INSTALL_DIR_` to the full path to the *Unity* directory:
 
